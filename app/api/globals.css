@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+:root {
+  --spotify-black: #121212;
+  --spotify-dark-gray: #181818;
+  --spotify-gray: #282828;
+  --spotify-green: #1DB954;
+  --spotify-white: #FFFFFF;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--spotify-black);
+  color: var(--spotify-white);
+  min-height: 100vh;
+  margin: 0;
+}
+
+
+body::-webkit-scrollbar {
+  width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--spotify-dark-gray);
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--spotify-gray);
+  border-radius: 20px;
+  border: 2px solid var(--spotify-dark-gray);
+}
+
+
+a {
+  color: var(--spotify-green);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: var(--spotify-green); 
+  opacity: 0.8;
+  text-decoration: none;
+}
+
+
+.btn-warning {
+    --bs-btn-bg: var(--spotify-green);
+    --bs-btn-border-color: var(--spotify-green);
+    --bs-btn-hover-bg: #1ed760;
+    --bs-btn-hover-border-color: #1ed760;
+    --bs-btn-active-bg: #1ed760;
+    --bs-btn-active-border-color: #1ed760;
+    --bs-btn-color: #000000; 
+}
+
+
+.card-dark {
+    background-color: var(--spotify-dark-gray) !important;
+    border-color: var(--spotify-gray) !important;
+}
+
+.bg-secondary {
+  --bs-bg-opacity: 1;
+  background-color: var(--spotify-gray) !important; 
+}
+
+.text-warning {
+    color: var(--spotify-green) !important;
+}
+
+.table-dark {
+    --bs-table-bg: var(--spotify-dark-gray);
+    --bs-table-striped-bg: var(--spotify-gray);
+    --bs-table-border-color: #3e3e3e;
+}
